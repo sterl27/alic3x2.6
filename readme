@@ -1,0 +1,1118 @@
+````md
+# Musaix Pro + Hermes Agent
+
+**Musaix Pro** is a sovereign AI music production and research platform built for advanced song analysis, playlist intelligence, artist research, Ableton Live integration, and agent-powered creative workflows.
+
+It combines a modern **Next.js / shadcn/ui dashboard**, an **Alic3X / Hermes agent layer**, and future-ready integrations for **YouTube Music, SoundCloud, Ableton Live, Supabase, Pinecone, OpenRouter, ElevenLabs, and local GPU audio tools**.
+
+---
+
+## Core Vision
+
+Musaix Pro is designed to become a complete **AI music operating system**.
+
+It is not just a chatbot.  
+It is not just a dashboard.  
+It is not just a music analyzer.
+
+It is a modular command center for:
+
+- Music research
+- Song analysis
+- Playlist analysis
+- Artist discovery
+- Style breakdowns
+- Lyrics interpretation
+- Production guidance
+- Ableton Live control
+- AI-assisted songwriting
+- Audio intelligence
+- Creative agent orchestration
+
+---
+
+## System Identity
+
+```txt
+Product: Musaix Pro
+Agent Core: Hermes / Alic3X
+Design Language: Liquid Noir
+Primary Domain: AI Music Production + Research
+Stack: Next.js, React, TypeScript, Tailwind, shadcn/ui, Supabase
+Future Stack: Pinecone, OpenRouter, ElevenLabs, FastAPI, Ableton OSC, Max for Live
+````
+
+---
+
+## Current Status
+
+This repository currently represents the foundation for a **Musaix Pro dashboard and integration shell**.
+
+### Current Capabilities
+
+* Modern Next.js app structure
+* shadcn/ui-ready frontend architecture
+* Liquid Noir dashboard direction
+* YouTube Music playlist reference integration
+* Modular music source system
+* README-backed product specification
+* Future-ready architecture for AI agents and audio analysis
+
+### Not Yet Implemented
+
+* Automatic YouTube Music playlist scraping
+* Full YouTube Music API support
+* Track-by-track playlist analysis
+* Real-time Ableton Live control
+* Supabase persistence
+* Pinecone memory indexing
+* ElevenLabs voice agent
+* Full audio feature extraction
+* User authentication
+* Billing / SaaS plans
+
+---
+
+## Primary Modules
+
+### 1. Musaix Dashboard
+
+The dashboard acts as the main control surface for the platform.
+
+Planned dashboard cards:
+
+* Playlist sources
+* Song analysis queue
+* Artist research modules
+* Lyrics analyzer
+* Production assistant
+* Ableton bridge status
+* Agent memory status
+* Recent sessions
+* AI model routing status
+
+Recommended route:
+
+```txt
+/app/dashboard/page.tsx
+```
+
+---
+
+### 2. YouTube Music Integration
+
+Musaix Pro includes YouTube Music playlist support for artist showcases, listening references, and future playlist-aware song analysis.
+
+### Source Playlist
+
+```txt
+https://music.youtube.com/playlist?list=PL-mE0UPnWTizmdUc4agDy00hm09EQJVBV
+```
+
+### Current Use Cases
+
+* Showcase official or curated music playlists
+* Provide listening references inside the Musaix dashboard
+* Support artist catalog review workflows
+* Feed future song-style research modules
+* Connect YouTube Music links to Musaix Pro analysis prompts
+
+### Planned Features
+
+* Playlist metadata extraction
+* Track-by-track analysis queue
+* YouTube Music reference cards
+* AI-generated playlist summaries
+* Song style comparison across playlist tracks
+* Integration with Musaix Research and Alic3X memory
+
+Recommended files:
+
+```txt
+/lib/music/playlists.ts
+/components/integrations/youtube-music-playlist-card.tsx
+/app/music/page.tsx
+```
+
+Example playlist object:
+
+```ts
+export const playlists = [
+  {
+    id: "musaix-youtube-music-main",
+    title: "Musaix YouTube Music Playlist",
+    platform: "YouTube Music",
+    url: "https://music.youtube.com/playlist?list=PL-mE0UPnWTizmdUc4agDy00hm09EQJVBV",
+    status: "reference",
+    features: [
+      "playlist reference",
+      "style research",
+      "artist showcase",
+      "future track analysis",
+    ],
+  },
+]
+```
+
+---
+
+## Hermes Agent Layer
+
+Hermes is the orchestration brain for Musaix Pro.
+
+It coordinates:
+
+* User commands
+* Music research
+* Playlist analysis
+* Lyrics analysis
+* Songwriting workflows
+* Style comparisons
+* Production recommendations
+* Memory retrieval
+* Tool routing
+* Future Ableton control
+
+### Hermes Responsibilities
+
+```txt
+User Request
+    ↓
+Hermes Router
+    ↓
+Task Classification
+    ↓
+Relevant Tool / Agent / Memory
+    ↓
+Structured Result
+    ↓
+Dashboard Output
+```
+
+### Planned Hermes Agents
+
+| Agent                | Purpose                                                |
+| -------------------- | ------------------------------------------------------ |
+| Router Agent         | Classifies user intent                                 |
+| Music Research Agent | Researches artists, songs, albums, and genres          |
+| Lyrics Agent         | Analyzes lyrics, meaning, themes, and structure        |
+| Style Agent          | Breaks down genre, instrumentation, and sonic identity |
+| Production Agent     | Gives arrangement, mixing, and mastering guidance      |
+| Playlist Agent       | Analyzes playlist-level mood, style, and sequencing    |
+| Ableton Agent        | Controls Ableton through OSC / Max for Live            |
+| Memory Agent         | Stores and retrieves project context                   |
+
+---
+
+## Alic3X Core
+
+Alic3X is the broader AI assistant layer connected to the Musaix ecosystem.
+
+### Alic3X Functions
+
+* Creative direction
+* Technical orchestration
+* Memory-assisted project recall
+* Research synthesis
+* Prompt generation
+* Code scaffolding
+* Workflow automation
+* Voice assistant expansion
+
+### Relationship to Hermes
+
+```txt
+Alic3X = High-level intelligence layer
+Hermes = Music production and execution agent
+Musaix Pro = User-facing product interface
+```
+
+---
+
+## Design Language
+
+Musaix Pro uses a premium dark interface system called **Liquid Noir**.
+
+### Visual Style
+
+* Black / obsidian base
+* Glassmorphism panels
+* Neon accent lines
+* Minimal cards
+* Dense but readable data layouts
+* Premium studio cockpit feel
+* Cyberpunk-inspired but clean
+* Built for long creative sessions
+
+### Recommended Theme Tokens
+
+```ts
+export const theme = {
+  colors: {
+    background: "#050505",
+    surface: "rgba(255,255,255,0.05)",
+    surfaceStrong: "rgba(255,255,255,0.1)",
+    border: "rgba(255,255,255,0.1)",
+    text: "#f5f5f5",
+    muted: "#a1a1aa",
+    primary: "#6366f1",
+    accent: "#ec4899",
+    danger: "#ef4444",
+    success: "#22c55e",
+  },
+}
+```
+
+---
+
+## Recommended Tech Stack
+
+### Frontend
+
+| Tool          | Purpose            |
+| ------------- | ------------------ |
+| Next.js       | App framework      |
+| React         | UI                 |
+| TypeScript    | Type safety        |
+| Tailwind CSS  | Styling            |
+| shadcn/ui     | UI components      |
+| Lucide React  | Icons              |
+| Framer Motion | Animation          |
+| Recharts      | Data visualization |
+
+### Backend
+
+| Tool            | Purpose                       |
+| --------------- | ----------------------------- |
+| Supabase        | Auth, database, storage       |
+| FastAPI         | Audio / MIR / Ableton backend |
+| PostgreSQL      | Persistent data               |
+| Redis / Upstash | Session, cache, rate limits   |
+| Vercel          | Frontend deployment           |
+
+### AI Layer
+
+| Tool          | Purpose                          |
+| ------------- | -------------------------------- |
+| OpenRouter    | Multi-model AI routing           |
+| OpenAI        | Fallback / structured reasoning  |
+| Pinecone      | Vector memory                    |
+| ElevenLabs    | Voice assistant                  |
+| NVIDIA NIM    | Optional model provider          |
+| Local RTX GPU | Whisper, Demucs, local inference |
+
+### Music / Audio Layer
+
+| Tool                  | Purpose                  |
+| --------------------- | ------------------------ |
+| Ableton Live 12 Suite | DAW                      |
+| Max for Live          | Ableton bridge           |
+| OSC                   | App ↔ Ableton messaging  |
+| librosa               | Audio feature extraction |
+| Demucs                | Stem separation          |
+| Whisper               | Transcription            |
+| Essentia              | Future MIR expansion     |
+
+---
+
+## Project Structure
+
+Recommended structure:
+
+```txt
+musaix-pro/
+├── app/
+│   ├── dashboard/
+│   │   └── page.tsx
+│   ├── music/
+│   │   └── page.tsx
+│   ├── analysis/
+│   │   └── page.tsx
+│   ├── agents/
+│   │   └── page.tsx
+│   └── api/
+│       ├── chat/
+│       ├── music/
+│       ├── playlists/
+│       └── analysis/
+│
+├── components/
+│   ├── ui/
+│   ├── dashboard/
+│   ├── music/
+│   ├── agents/
+│   └── integrations/
+│       └── youtube-music-playlist-card.tsx
+│
+├── lib/
+│   ├── music/
+│   │   └── playlists.ts
+│   ├── agents/
+│   ├── supabase/
+│   ├── pinecone/
+│   └── utils.ts
+│
+├── public/
+│
+├── styles/
+│
+├── README.md
+├── package.json
+├── tailwind.config.ts
+├── components.json
+└── .env.example
+```
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/sterl27/alic3x-ui.git
+cd alic3x-ui
+npm install
+npm run dev
+```
+
+Open:
+
+```txt
+http://localhost:3000
+```
+
+---
+
+## Environment Variables
+
+Create:
+
+```txt
+.env.local
+```
+
+Recommended starter variables:
+
+```env
+# Supabase
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+
+# OpenRouter
+OPENROUTER_API_KEY=
+
+# OpenAI fallback
+OPENAI_API_KEY=
+
+# Pinecone
+PINECONE_API_KEY=
+PINECONE_INDEX=
+
+# ElevenLabs
+ELEVENLABS_API_KEY=
+ELEVENLABS_HERMES_VOICE_ID=
+
+# App
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+NEXT_PUBLIC_APP_NAME="Musaix Pro"
+```
+
+---
+
+## shadcn/ui Setup
+
+Initialize shadcn/ui:
+
+```bash
+npx shadcn@latest init
+```
+
+Recommended components:
+
+```bash
+npx shadcn@latest add button card input textarea badge tabs separator scroll-area sheet dialog dropdown-menu
+```
+
+Optional AI UI direction:
+
+```bash
+npm install ai
+```
+
+Recommended packages:
+
+```bash
+npm install lucide-react framer-motion recharts clsx tailwind-merge
+```
+
+---
+
+## YouTube Music Playlist Card
+
+Recommended file:
+
+```txt
+components/integrations/youtube-music-playlist-card.tsx
+```
+
+```tsx
+import { ExternalLink, Music } from "lucide-react"
+
+export function YouTubeMusicPlaylistCard() {
+  return (
+    <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5 shadow-2xl backdrop-blur">
+      <div className="flex items-center gap-3">
+        <div className="rounded-xl bg-red-500/10 p-3 text-red-400">
+          <Music className="h-5 w-5" />
+        </div>
+
+        <div>
+          <h3 className="text-lg font-semibold text-white">
+            YouTube Music Playlist
+          </h3>
+          <p className="text-sm text-zinc-400">
+            Source playlist for Musaix listening, analysis, and showcase flows.
+          </p>
+        </div>
+      </div>
+
+      <a
+        href="https://music.youtube.com/playlist?list=PL-mE0UPnWTizmdUc4agDy00hm09EQJVBV"
+        target="_blank"
+        rel="noreferrer"
+        className="mt-5 inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-sm font-medium text-black transition hover:bg-zinc-200"
+      >
+        Open Playlist
+        <ExternalLink className="h-4 w-4" />
+      </a>
+    </div>
+  )
+}
+```
+
+---
+
+## Dashboard Page
+
+Recommended file:
+
+```txt
+app/dashboard/page.tsx
+```
+
+```tsx
+import { YouTubeMusicPlaylistCard } from "@/components/integrations/youtube-music-playlist-card"
+
+export default function DashboardPage() {
+  return (
+    <main className="min-h-screen bg-black p-6 text-white">
+      <section className="mx-auto max-w-7xl space-y-6">
+        <div>
+          <p className="text-sm uppercase tracking-[0.3em] text-zinc-500">
+            Musaix Pro
+          </p>
+
+          <h1 className="mt-2 text-3xl font-bold tracking-tight">
+            Studio Control Dashboard
+          </h1>
+
+          <p className="mt-2 max-w-2xl text-sm text-zinc-400">
+            Central command surface for music research, playlist references,
+            AI-assisted analysis, and production workflows.
+          </p>
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+          <YouTubeMusicPlaylistCard />
+        </div>
+      </section>
+    </main>
+  )
+}
+```
+
+---
+
+## Music Research Module
+
+The Music Research module will analyze artists, albums, songs, genres, and playlists.
+
+### Planned Inputs
+
+* Artist name
+* Song title
+* Album title
+* Playlist URL
+* YouTube Music URL
+* SoundCloud URL
+* Lyrics text
+* Audio file
+* User prompt
+
+### Planned Outputs
+
+* Artist overview
+* Genre classification
+* Song meaning
+* Production style
+* Instrumentation
+* Mood and emotional tone
+* Similar songs
+* Sonic DNA profile
+* AI generation tags
+* Suno / Udio-style prompt helpers
+
+---
+
+## Song Analysis Module
+
+The song analysis system should produce structured reports.
+
+### Report Template
+
+```md
+# Song Analysis
+
+## Metadata
+
+- Title:
+- Artist:
+- Album:
+- Release Year:
+- Genre:
+- Mood:
+
+## Summary
+
+Brief explanation of the song.
+
+## Lyrics and Meaning
+
+Interpretation of the lyrics, themes, and narrative.
+
+## Musical Style
+
+Breakdown of genre, rhythm, instrumentation, harmony, and arrangement.
+
+## Production Notes
+
+Analysis of mix, mastering, vocal treatment, effects, and sound design.
+
+## Sonic DNA
+
+Reusable style descriptors.
+
+## Creative Prompt
+
+A safe, artist-free prompt for future music generation.
+```
+
+---
+
+## Playlist Analysis Module
+
+Future playlist analysis should evaluate the playlist as a complete listening object.
+
+### Planned Features
+
+* Track listing
+* Mood arc
+* Genre distribution
+* Tempo tendencies
+* Energy curve
+* Artist overlap
+* Production pattern detection
+* Sequencing logic
+* AI-generated summary
+* Suggested companion tracks
+* Exportable report
+
+### Playlist Pipeline
+
+```txt
+Playlist URL
+    ↓
+Metadata Extraction
+    ↓
+Track Normalization
+    ↓
+Song-Level Analysis
+    ↓
+Playlist-Level Pattern Detection
+    ↓
+AI Summary
+    ↓
+Save to Database / Memory
+```
+
+---
+
+## Ableton Live Integration
+
+Musaix Pro is designed to connect with **Ableton Live 12 Suite** using **Max for Live** and **OSC**.
+
+### Planned Ableton Controls
+
+* Play
+* Stop
+* Tempo change
+* Scene launch
+* Clip trigger
+* Track mute / solo
+* Device parameter control
+* Arrangement markers
+* MIDI generation
+* Mix feedback
+* Stem import workflow
+
+### Ableton Bridge Architecture
+
+```txt
+Musaix Pro Dashboard
+    ↓
+Next.js API Route
+    ↓
+FastAPI OSC Backend
+    ↓
+OSC Message
+    ↓
+Max for Live Device
+    ↓
+Ableton Live Set
+```
+
+### Example OSC Routes
+
+```txt
+/play
+/stop
+/tempo
+/scene/launch
+/clip/trigger
+/track/mute
+/track/volume
+/device/parameter
+```
+
+---
+
+## AI Chat Interface
+
+The AI chat should be tool-capable, music-aware, and connected to the Hermes agent layer.
+
+### Planned Features
+
+* Streaming responses
+* Markdown rendering
+* File upload
+* Audio upload
+* Playlist URL parsing
+* Tool call display
+* Memory retrieval
+* Citations
+* Agent routing
+* Session history
+
+### Recommended Chat Stack
+
+```bash
+npm install ai react-markdown remark-gfm
+```
+
+Optional syntax highlighting:
+
+```bash
+npm install react-syntax-highlighter
+```
+
+---
+
+## Database Plan
+
+Supabase tables:
+
+```sql
+create table profiles (
+  id uuid primary key,
+  email text,
+  display_name text,
+  created_at timestamp default now()
+);
+
+create table playlists (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid,
+  title text,
+  platform text,
+  url text not null,
+  status text default 'reference',
+  created_at timestamp default now()
+);
+
+create table tracks (
+  id uuid primary key default gen_random_uuid(),
+  playlist_id uuid references playlists(id),
+  title text,
+  artist text,
+  album text,
+  url text,
+  position int,
+  created_at timestamp default now()
+);
+
+create table analyses (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid,
+  source_type text,
+  source_id text,
+  title text,
+  content jsonb,
+  created_at timestamp default now()
+);
+
+create table agent_sessions (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid,
+  title text,
+  created_at timestamp default now()
+);
+
+create table agent_messages (
+  id uuid primary key default gen_random_uuid(),
+  session_id uuid references agent_sessions(id),
+  role text not null,
+  content text not null,
+  created_at timestamp default now()
+);
+```
+
+---
+
+## Pinecone Memory Plan
+
+Pinecone will store long-term semantic memory for:
+
+* User music preferences
+* Prior analyses
+* Artist research
+* Playlist summaries
+* Production notes
+* Songwriting patterns
+* Ableton session notes
+* Project history
+
+### Memory Object
+
+```ts
+type MusaixMemory = {
+  id: string
+  userId: string
+  type:
+    | "song_analysis"
+    | "playlist_summary"
+    | "artist_research"
+    | "production_note"
+    | "ableton_session"
+    | "lyrics_feedback"
+  text: string
+  metadata: {
+    source?: string
+    platform?: string
+    artist?: string
+    song?: string
+    playlist?: string
+    createdAt: string
+  }
+}
+```
+
+---
+
+## OpenRouter Model Routing
+
+OpenRouter can be used to route requests to the best available model.
+
+### Suggested Routing
+
+| Task                  | Model Type               |
+| --------------------- | ------------------------ |
+| Fast chat             | Lightweight model        |
+| Deep song analysis    | Strong reasoning model   |
+| Lyrics interpretation | Creative reasoning model |
+| Code generation       | Coding model             |
+| Research summary      | Web-capable model        |
+| Long documents        | Long-context model       |
+
+### Fallback Pattern
+
+```txt
+Primary Model
+    ↓ if unavailable
+Secondary Model
+    ↓ if unavailable
+OpenAI fallback
+    ↓ if unavailable
+Local model fallback
+```
+
+---
+
+## ElevenLabs Voice Layer
+
+ElevenLabs can be used for Hermes voice interaction.
+
+### Planned Features
+
+* Voice assistant mode
+* Spoken music coaching
+* Real-time production guidance
+* Hands-free studio workflow
+* Voice summaries of analysis reports
+* Future barge-in support
+
+### Voice Flow
+
+```txt
+User Voice
+    ↓
+Speech-to-Text
+    ↓
+Hermes Agent
+    ↓
+Tool / Memory / Music Analysis
+    ↓
+Text Response
+    ↓
+ElevenLabs Voice Output
+```
+
+---
+
+## Local GPU Audio Tools
+
+For serious music intelligence, Musaix Pro should eventually use local tools.
+
+### RTX Workloads
+
+| Tool                  | Purpose                |
+| --------------------- | ---------------------- |
+| Whisper               | Transcribe vocals      |
+| Demucs                | Split stems            |
+| librosa               | Extract audio features |
+| local LLM             | Private reasoning      |
+| local embedding model | Private vector memory  |
+
+### Audio Analysis Features
+
+* BPM
+* Key
+* Chroma
+* MFCCs
+* Spectral centroid
+* Spectral rolloff
+* RMS loudness
+* Onsets
+* Beat grid
+* Section changes
+* Vocal transcription
+* Stem separation
+
+---
+
+## Roadmap
+
+## Phase 1 — UI Foundation
+
+* [x] Define Musaix Pro direction
+* [x] Add YouTube Music source playlist
+* [x] Draft README
+* [x] Define dashboard structure
+* [ ] Build dashboard page
+* [ ] Add playlist card component
+* [ ] Add music route
+* [ ] Add reusable source data file
+
+## Phase 2 — Supabase Integration
+
+* [ ] Add Supabase client
+* [ ] Add auth
+* [ ] Add playlists table
+* [ ] Add analysis table
+* [ ] Save playlist references
+* [ ] Save agent sessions
+
+## Phase 3 — AI Chat
+
+* [ ] Add streaming chat route
+* [ ] Add Hermes system prompt
+* [ ] Add music analysis prompt templates
+* [ ] Add markdown rendering
+* [ ] Add session history
+* [ ] Add tool call display
+
+## Phase 4 — Playlist Intelligence
+
+* [ ] Parse playlist URLs
+* [ ] Add playlist metadata fields
+* [ ] Add manual track entry
+* [ ] Add track analysis queue
+* [ ] Add playlist-level summary
+* [ ] Export playlist reports
+
+## Phase 5 — Audio Analysis
+
+* [ ] Add upload support
+* [ ] Add FastAPI audio backend
+* [ ] Add librosa feature extraction
+* [ ] Add Whisper transcription
+* [ ] Add Demucs stem separation
+* [ ] Add analysis dashboard charts
+
+## Phase 6 — Ableton Bridge
+
+* [ ] Build FastAPI OSC server
+* [ ] Build Max for Live receiver
+* [ ] Add transport controls
+* [ ] Add tempo controls
+* [ ] Add scene launch controls
+* [ ] Add MIDI generation tools
+* [ ] Add mix feedback panel
+
+## Phase 7 — Voice Agent
+
+* [ ] Add ElevenLabs config
+* [ ] Add Hermes voice profile
+* [ ] Add voice response route
+* [ ] Add voice control UI
+* [ ] Add studio coaching mode
+
+---
+
+## Development Commands
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+```
+
+If using pnpm:
+
+```bash
+pnpm install
+pnpm dev
+pnpm build
+pnpm lint
+```
+
+---
+
+## Deployment
+
+Recommended deployment target:
+
+```txt
+Vercel
+```
+
+### Vercel Setup
+
+```bash
+npm install -g vercel
+vercel login
+vercel
+```
+
+Production deploy:
+
+```bash
+vercel --prod
+```
+
+---
+
+## .env.example
+
+```env
+NEXT_PUBLIC_APP_NAME="Musaix Pro"
+NEXT_PUBLIC_APP_URL="http://localhost:3000"
+
+NEXT_PUBLIC_SUPABASE_URL=""
+NEXT_PUBLIC_SUPABASE_ANON_KEY=""
+SUPABASE_SERVICE_ROLE_KEY=""
+
+OPENROUTER_API_KEY=""
+OPENAI_API_KEY=""
+
+PINECONE_API_KEY=""
+PINECONE_INDEX=""
+
+ELEVENLABS_API_KEY=""
+ELEVENLABS_HERMES_VOICE_ID=""
+
+YOUTUBE_MUSIC_PLAYLIST_URL="https://music.youtube.com/playlist?list=PL-mE0UPnWTizmdUc4agDy00hm09EQJVBV"
+```
+
+---
+
+## Product Positioning
+
+Musaix Pro is built for creators who need more than basic AI music prompts.
+
+It is for:
+
+* Producers
+* Songwriters
+* Artists
+* Engineers
+* DJs
+* Music researchers
+* AI music builders
+* Creative technologists
+
+### Core Promise
+
+```txt
+Analyze music. Understand style. Generate better ideas. Control the studio.
+```
+
+---
+
+## System Summary
+
+```txt
+Musaix Pro
+    ↓
+Liquid Noir Dashboard
+    ↓
+Hermes / Alic3X Agent Layer
+    ↓
+Music Research + Playlist Intelligence
+    ↓
+Supabase + Pinecone Memory
+    ↓
+Ableton Live + Audio Intelligence
+    ↓
+Voice-Driven Creative Studio
+```
+
+---
+
+## License
+
+Private / Proprietary unless otherwise specified.
+
+---
+
+## Author
+
+Built by **Sterling Atkinson**.
+
+AI music production.
+Creative systems.
+Agentic software.
+Sovereign studio infrastructure.
+
+```
+```
